@@ -1,7 +1,7 @@
 ### Process
-In this experiment, I created a two-bit adder by combining a previously made half-adder and a new full-adder.   
+In this experiment, I created a full adder by modifying a previously made half-adder.   
  
-Chips added: 7486 (XOR), 7408 (AND), 7432 (OR).   
+Chips added: 74HC86 (XOR), 74HC08 (AND), 74HC32 (OR).   
 
 Input: three switches representing x, y, and carry-in.   
 
